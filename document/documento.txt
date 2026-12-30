@@ -1,0 +1,47 @@
+EXPLICAÇÃO
+
+/* Resets básicos no seletor universal */
+* {
+    margin: 0px;
+    border: 0px;
+    padding: 10px;
+    /*  box-sizing: border-box; 
+        preenchimento (padding) e a borda (border) dentro da largura 
+        (width) e altura (height) para facilitar a responsividade.
+    */
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+
+
+/* Responsividade para "img" */
+img {
+/* 
+max-width: 100% → impede a imagem ultrapassar o tamanho do container 
+(não criamos container explícito)
+height: auto → para evitar distorções, proporção original
+*/
+max-width: 100%;
+height: auto;
+display: block;
+}
+
+================================
+DATA ATUAL -> JAVA SCRIPT
+.........................
+
+Não é o caso aqui nesse exemplo, estamos no HTML aqui!
+
+<script>
+function mensagem() {
+const tempo = new Date();
+var dados =
+"INTRODUÇÃO JAVASCRIPT\n\n" +
+"Página.......: index.html\n" +
+"Data.........: " + tempo.toLocaleDateString('pt-BR') +
+"\n" +
+"Versão.......: 1.0\n" +
+"Programador..: eu\n";
+alert(dados);
+console.log(dados);
+}
