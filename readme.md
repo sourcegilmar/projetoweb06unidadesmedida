@@ -1,5 +1,5 @@
 <h2>PROJETO 06</h2>
-A unidades de medida REM<br>
+A unidade de medida REM<br>
 <br>
 <h3>OBJETIVOS:</h3>
 - Trabalhar com Seções<br>
