@@ -8,3 +8,87 @@
     /* fall back = reserva, plano B, retaguarda */
 }
 
+/* questão 13 */
+.separador {
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+
+/* questão 14 */
+html{
+    font-size: 62.5%;
+}
+
+/* questão 15 */
+body{
+    background-color: #87CEEB;
+}
+
+/* questão 16 */
+h1 {
+    border: 1px solid #000;
+    background-color: #808080;
+    font-family: arial;
+    font-size: 1.5rem;
+    padding-top: 1.5rem;
+    padding-bottom: 1.5rem;
+}
+
+/* questão 17 */
+/* Responsividade para "img" */
+img {
+    max-width: 100%;
+    height: auto;
+    /* display: block; para não interferir no text-align: center*/
+}
+
+/* questão 18 */
+figure {
+    text-align: center;
+    background-color: #808080;
+}
+
+/* questão 19 */
+h2 {    
+    font-size: 1.8rem;
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+}
+
+/* questão 20 */
+.unidaderem {
+    border: 1px solid #000;
+    background-color: #D3D3D3;
+    font-family: arial;
+    font-size: 1.6rem;
+}
+
+/* questão 21 */
+footer {
+    border: 1px solid #000;
+    background-color: #808080;
+}
+
+/* questão 22 - classe "rodape" criada no HTML */
+
+
+/* questão 23 */
+.rodape {    
+    font-size: 1.6rem;
+}
+
+/* questão 24 */
+.voltar {
+    font-size: 2rem;
+}
+
+/* questão 29 */
+.mensagemsite {
+    color: #0000ff;
+    font-size: 2rem;
+}
+
+/* fim */
+
+
+
